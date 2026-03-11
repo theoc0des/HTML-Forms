@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+
+    <title>Visionary Studio | Job Application</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" type="image/jpeg" href="images/vizion.jpg">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <title>Job Application Form</title>
+
+</head>
+
+
+<body>
+    <div class="main container">
+        <div class="left panel">
+            <h2 class="mb-3">Welcome to <span style="color: #6f4d4d;">Visionary Studios</span>!</h2>
+            Get started with your job application today and take the first step towards a rewarding career with
+            Visionary Studios!
+            </h2>
+        </div>
+
+        <div class="right panel">
+
+            <h1>Job Application Form</h1>
+
+            <form>
+
+                <fieldset>
+                    <div class="row align-items-center mb-5">
+                        <div class="col-md-4 text-center">
+
+                            <h2>Personal Information</h2>
+
+                            <label>Full Name:</label><br>
+                            <input type="text" name="fullname" required><br><br>
+
+                            <label>Email:</label><br>
+                            <input type="email" name="email" required><br><br>
+
+                            <label>Phone Number:</label><br>
+                            <input type="tel" name="phone"><br><br>
+
+                            <label>Date of Birth:</label><br>
+                            <input type="date" name="dob"><br><br>
+
+                            <label>Gender:</label><br>
+                            <input type="radio" name="gender"> Male
+                            <input type="radio" name="gender"> Female
+                            <input type="radio" name="gender"> Other
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <h2>Job Details</h2>
+
+                    <label>Desired Job Title</Title>:</label><br>
+                    <select name="position">
+                        <option>Chief Executive Officer</option>
+                        <option>Project Manager</option>
+                        <option>HR Manager</option>
+                        <option>Account Executive</option>
+                        <option>Business Development Associate</option>
+                        <option>Junior Sales Executive</option>
+                        <option>Inside Sales Representative</option>
+                        <option>Marketing Manager</option>
+                        <option>Sales Supervisor</option>
+                        <option>Regional Sales Manager</option>
+                        <option>Sales Team Leader</option>
+                        <option>Data Analyst</option>
+                    </select><br><br>
+
+                    <label>Areas of Interest:</label><br>
+                    <input type="checkbox" name="Interest" value="Account Executive"> Account Executive <br>
+                    <input type="checkbox" name="Interest" value="Business Development"> Business Development<br>
+                    <input type="checkbox" name="Interest" value="Inside Sales"> Inside Sales<br>
+                    <input type="checkbox" name="Interest" value="Sales Manager"> Sales Manager<br>
+                    <input type="checkbox" name="Interest" value="VP Sales"> VP Sales<br><br>
+
+                    <label>Expected Salary:P </label><br>
+                    <input type="number" name="salary" step="0.01"><br><br>
+
+                    <label>Available Start Date:</label><br>
+                    <input type="date" name="startdate"><br><br>
+
+                    <label>Relocation:</label><br>
+                    <input type="radio" name="Relocation" value="Yes"> Yes
+                    <input type="radio" name="Relocation" value="No"> No<br><br>
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <h2>Employment Type</h2>
+
+                    <input type="radio" name="employment"> Part-time contract<br>
+                    <input type="radio" name="employment"> Part-time permanent<br>
+                    <input type="radio" name="employment"> Full-time contract<br>
+                    <input type="radio" name="employment"> Full-time permanent<br>
+
+                </fieldset>
+
+                <br>
+
+                <label>Tell us about yourself:</label><br>
+                <textarea rows="4" cols="40"></textarea>
+
+                <br><br>
+
+                <input type="submit" value="Submit Application">
+                <input type="reset" value="Clear Form">
+
+            </form>
+        </div>
+    </div>
+
+
+</body>
+
+</html>
