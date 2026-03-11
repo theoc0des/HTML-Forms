@@ -20,7 +20,7 @@ fieldset:focus-within {
 input[type="text"], input[type="email"], input[type="tel"], input[type="date"], input[type="number"], select, textarea {
     background-color: #2c2b2f;
     color: #ffffff;
-    border: 2px solid #d3d0d0;
+    border: 2px solid #cacaca;
     border-radius: 10px;
     padding: 0.75rem;
     font-family: 'Poppins', sans-serif;
@@ -47,7 +47,7 @@ input[type="reset"], input[type="submit"] {
 }
 
 input[type="reset"]:hover, input[type="submit"]:hover {
-    background-color: #7c3aed;
+    background-color: #c66969;
     color: #ffffff;
 }
 @media (max-width: 768px) {

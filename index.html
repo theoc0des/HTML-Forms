@@ -22,7 +22,7 @@
 <body>
     <div class="main container">
         <div class="left panel">
-            <h2 class="mb-3">Welcome to <span style="color: #6f4d4d;">Visionary Studios</span>!</h2>
+            <h2 class="mb-3">Welcome to <span style="color: #c66969;">Visionary Studios</span>!</h2>
             Get started with your job application today and take the first step towards a rewarding career with
             Visionary Studios!
             </h2>
@@ -32,7 +32,7 @@
 
             <h1>Job Application Form</h1>
 
-            <form>
+            <form novalidate>
 
                 <fieldset>
                     <div class="row align-items-center mb-5">
@@ -40,22 +40,22 @@
 
                             <h2>Personal Information</h2>
 
-                            <label>Full Name:</label><br>
+                            <label>Full Names:</label><br>
                             <input type="text" name="fullname" required><br><br>
 
                             <label>Email:</label><br>
-                            <input type="email" name="email" required><br><br>
+                            <input type="email" name="email" placeholder="example@email.com" required><br><br>
 
                             <label>Phone Number:</label><br>
-                            <input type="tel" name="phone"><br><br>
+                            <input type="tel" name="phone" pattern="[0-9]{8}" placeholder="8-digit number" required><br><br>
 
                             <label>Date of Birth:</label><br>
-                            <input type="date" name="dob"><br><br>
+                            <input type="date" name="dob" required><br><br>
 
                             <label>Gender:</label><br>
-                            <input type="radio" name="gender"> Male
-                            <input type="radio" name="gender"> Female
-                            <input type="radio" name="gender"> Other
+                            <input type="radio" name="gender" value="Male" required> Male
+                            <input type="radio" name="gender" value="Female" required> Female
+                            <input type="radio" name="gender" value="Other" required> Other
 
                 </fieldset>
 
@@ -65,7 +65,7 @@
                     <h2>Job Details</h2>
 
                     <label>Desired Job Title</Title>:</label><br>
-                    <select name="position">
+                    <select name="position" required>
                         <option>Chief Executive Officer</option>
                         <option>Project Manager</option>
                         <option>HR Manager</option>
@@ -81,21 +81,21 @@
                     </select><br><br>
 
                     <label>Areas of Interest:</label><br>
-                    <input type="checkbox" name="Interest" value="Account Executive"> Account Executive <br>
+                    <input type="checkbox" name="Interest" value="Account Executive" > Account Executive <br>
                     <input type="checkbox" name="Interest" value="Business Development"> Business Development<br>
                     <input type="checkbox" name="Interest" value="Inside Sales"> Inside Sales<br>
                     <input type="checkbox" name="Interest" value="Sales Manager"> Sales Manager<br>
                     <input type="checkbox" name="Interest" value="VP Sales"> VP Sales<br><br>
 
                     <label>Expected Salary:P </label><br>
-                    <input type="number" name="salary" step="0.01"><br><br>
+                    <input type="number" name="salary" step="0.01" required><br><br>
 
                     <label>Available Start Date:</label><br>
-                    <input type="date" name="startdate"><br><br>
+                    <input type="date" name="startdate" required><br><br>
 
                     <label>Relocation:</label><br>
-                    <input type="radio" name="Relocation" value="Yes"> Yes
-                    <input type="radio" name="Relocation" value="No"> No<br><br>
+                    <input type="radio" name="Relocation" value="Yes" required> Yes
+                    <input type="radio" name="Relocation" value="No" required> No<br><br>
 
                 </fieldset>
 
@@ -118,12 +118,14 @@
 
                 <br><br>
 
-                <input type="submit" value="Submit Application">
                 <input type="reset" value="Clear Form">
-
+                <input type="submit" value="Submit Application" required>
             </form>
         </div>
     </div>
+
+
+
 
 
 </body>
